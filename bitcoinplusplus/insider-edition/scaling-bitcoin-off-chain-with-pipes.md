@@ -12,7 +12,6 @@ tags:
 speakers:
   - 'Misha Komarov'
   - 'niftynei'
-  - 'Adam Fiscor'
 categories:
   - 'podcast'
 source_file: 'https://youtu.be/IJl3z6ZhSVQ'
