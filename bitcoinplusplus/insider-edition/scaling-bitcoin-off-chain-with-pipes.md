@@ -1,21 +1,22 @@
 ---
 title: 'Scaling Bitcoin Off-Chain with PIPEs'
-speakers:
-  - Misha Komarov
-  - niftynei
+transcript_by: 'Emerack via review.btctranscripts.com'
+media: 'https://youtu.be/IJl3z6ZhSVQ'
 date: '2026-03-20'
 tags:
-  - covenants
-  - proof-systems
-  - cryptography
-  - scalability
-  - btcplusplus
+  - 'covenants'
+  - 'proof-systems'
+  - 'cryptography'
+  - 'scalability'
+  - 'btcplusplus'
+speakers:
+  - 'Misha Komarov'
+  - 'niftynei'
+  - 'Adam Fiscor'
 categories:
-  - podcast
-source_file: https://youtu.be/IJl3z6ZhSVQ
-media: https://youtu.be/IJl3z6ZhSVQ
-summary: In this Bitcoin++ Insider Edition interview filmed in Istanbul, niftynei sits down with Misha Komarov to discuss Bitcoin PIPEs — a research project that uses functional and witness encryption to enable covenants and zero-knowledge proof verification on Bitcoin without any soft fork by moving computation entirely off-chain. The core idea is to encrypt a key or signature such that it can only be decrypted by correctly executing the target off-chain computation, enabling trustless non-interactive ZK rollup state transition verification in a single Bitcoin transaction without BitVM-style optimistic games; Misha also covers the v1 economic security model and its high server-side decryption cost, the v2 push toward exponential attack complexity and practical client-side performance, and hints at a future pipe script as a soft-fork-free extension of Bitcoin Script.
-transcript_by: 0tuedon via tstbtc v1.0.0 --needs-review
+  - 'podcast'
+source_file: 'https://youtu.be/IJl3z6ZhSVQ'
+summary: 'In this Bitcoin++ Insider Edition interview filmed in Istanbul, niftynei sits down with Misha Komarov to discuss Bitcoin PIPEs — a research project that uses functional and witness encryption to enable covenants and zero-knowledge proof verification on Bitcoin without any soft fork by moving computation entirely off-chain. The core idea is to encrypt a key or signature such that it can only be decrypted by correctly executing the target off-chain computation, enabling trustless non-interactive ZK rollup state transition verification in a single Bitcoin transaction without BitVM-style optimistic games; Misha also covers the v1 economic security model and its high server-side decryption cost, the v2 push toward exponential attack complexity and practical client-side performance, and hints at a future pipe script as a soft-fork-free extension of Bitcoin Script.'
 ---
 
 Speaker 0: 00:00:00
